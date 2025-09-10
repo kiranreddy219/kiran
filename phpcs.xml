@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<ruleset name="CustomRuleset">
+    <rule ref="PSR12"/>
+    <exclude name="PEAR.Commenting.ClassComment.Missing"/>
+    <!-- Enforce LF line endings -->
+    <rule ref="Generic.Files.LineEndings">
+        <properties>
+            <property name="eolChar" value="\n"/>
+        </properties>
+    </rule>
+</ruleset>

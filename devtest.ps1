@@ -1,0 +1,1 @@
+.\tests\BatchFilesRegression\switchEnvToDevTest.ps1

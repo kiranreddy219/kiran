@@ -1,0 +1,1 @@
+.\tests\BatchFilesRegression\switchEnvToDevLocal.ps1

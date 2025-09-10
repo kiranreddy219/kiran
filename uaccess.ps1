@@ -1,0 +1,1 @@
+.\tests\BatchFilesRegression\updateAccessFilesCommon.ps1

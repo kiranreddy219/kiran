@@ -1,0 +1,1 @@
+.\tests\BatchFilesRegression\Common\BranchesManipulation\MPN\setMPNbranchesAndUpdate_Dev.ps1

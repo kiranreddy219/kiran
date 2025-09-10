@@ -1,0 +1,1 @@
+.\tests\BatchFilesRegression\switchToTestBranchMaster.ps1

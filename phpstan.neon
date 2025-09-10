@@ -1,0 +1,28 @@
+parameters:
+  level: 4
+  bootstrapFiles:
+    - C:\\Server\\awrk\\InMarket\\LoanDB\\_GIT\\LoanDB-Test\\vendor\\codeception\\module-webdriver\\src\\Codeception\\Module\\WebDriver.php
+    - C:\\Server\\awrk\\InMarket\\LoanDB\\_GIT\\LoanDB-Test\\vendor\\codeception\\module-db\\src\\Codeception\\Module\\Db.php
+    - C:\\Server\\awrk\\InMarket\\LoanDB\\_GIT\\LoanDB-Test\\vendor\\php-webdriver\\webdriver\\lib\\WebDriverBy.php
+    - C:\\Server\\awrk\\InMarket\\LoanDB\\_GIT\\WebLib\\API\\parts\\Log.php
+    - C:\\Server\\awrk\\InMarket\\LoanDB\\_GIT\\LoanDB-Test\\vendor\\codeception\\codeception\\src\\Codeception\\Exception\\ModuleException.php
+    - C:\\Server\\awrk\\InMarket\\LoanDB\\_GIT\\WebLib\\Utilities\\Security\\Security.php
+    - C:\\Server\\awrk\\InMarket\\LoanDB\\_GIT\\WebLib\\API\\parts\\DT.php
+  ignoreErrors:    
+    - '#Function json_validate not found.#'
+    - '#has invalid type Tests\\Support\\AcceptanceTester#'
+    - '#has unknown class Tests\\Support\\AcceptanceTester as its type.#'
+    - '#has invalid return type Tests\\Support\\AcceptanceTester.#'
+    - '#on an unknown class Tests\\Support\\AcceptanceTester.#'
+    - '#Call to an undefined method Codeception\\Module::#'
+    - '#Call to an undefined method COM::#'
+    - '#Access to an undefined property COM::#'
+  paths:
+    - tests
+  excludePaths:
+    - vendor
+    - tests/Support/_generated/*
+    - tests/Support/AcceptanceTester.php
+    - tests/Support/FunctionalTester.php
+    - tests/Support/UnitTester.php    
+    - tests/Support/Helper/User32Functions.php

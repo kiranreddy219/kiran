@@ -1,0 +1,1 @@
+.\tests\BatchFilesRegression\Common\BranchesManipulation\SLC\setSLCbranchesAndUpdate_Master.ps1

@@ -1,0 +1,15 @@
+# Visual Studio Code
+*.code_workspace
+.vscode
+.git
+
+#Vendor packages
+vendor/**
+
+tests/_output/**
+
+composer.lock
+
+logFoldersList.json
+logs/**
+!.git/hooks/pre-commit

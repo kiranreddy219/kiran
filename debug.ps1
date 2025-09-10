@@ -1,0 +1,1 @@
+.\tests\BatchFilesRegression\Common\setCommonVarsDebug.ps1
